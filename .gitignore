@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.ipynb_checkpoints/
+.local/
+data/*
+!data/SOURCE.md
+*.csv
+!reports/*.csv
+
+/reports/test.csv
+/reports/peaks.csv
+
+!data/data_power. Time series.csv
